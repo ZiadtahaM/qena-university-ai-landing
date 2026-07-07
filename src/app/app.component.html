@@ -1,0 +1,81 @@
+<!-- 
+  Main Navigation Header 
+  Uses dynamic class binding to apply 'scrolled' class when user scrolls down.
+-->
+<header class="main-header" [class.scrolled]="isScrolled">
+  <nav class="container">
+    <div class="logo">
+      <span class="gradient-text">Qena</span> AI.
+    </div>
+    <ul class="nav-links">
+      <li><a (click)="scrollToElement('hero')">Home</a></li>
+      <li><a (click)="scrollToElement('features')">Research</a></li>
+      <li><a (click)="scrollToElement('contact')" class="btn-outline">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero Section with Glowing Gradients -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content container">
+      <div class="badge">Future of Technology</div>
+      <h1 class="hero-title">
+        Pioneering <span class="gradient-text">Artificial Intelligence</span> in Higher Education.
+      </h1>
+      <p class="hero-subtitle">
+        Discover the cutting-edge Artificial Intelligence initiatives and research at Qena University, 
+        shaping the future of autonomous systems and neural networks.
+      </p>
+      <div class="hero-actions">
+        <button (click)="scrollToElement('features')" class="btn-primary">Explore Research</button>
+        <button (click)="scrollToElement('contact')" class="btn-secondary">Partner With Us</button>
+      </div>
+    </div>
+    <!-- Abstract decorative background elements -->
+    <div class="glow-sphere sphere-1"></div>
+    <div class="glow-sphere sphere-2"></div>
+  </section>
+
+  <!-- AI Features Grid Section -->
+  <section id="features" class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Core <span class="gradient-text">Research</span> Areas</h2>
+        <p>Pushing the boundaries of what machine intelligence can achieve.</p>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Dynamically render feature cards from the aiFeatures array in the component -->
+        <div class="feature-card" *ngFor="let feature of aiFeatures">
+          <div class="icon-wrapper" [ngClass]="feature.colorClass">
+            <span class="feature-icon">{{ feature.icon }}</span>
+          </div>
+          <h3>{{ feature.name }}</h3>
+          <p>{{ feature.description }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action / Contact Section -->
+  <section id="contact" class="contact-section">
+     <div class="container contact-box glass-panel">
+        <div class="contact-content">
+          <h2>Ready to <span class="gradient-text">Collaborate?</span></h2>
+          <p>Join us in developing the next generation of AI technologies. We are open to academic and industry partnerships.</p>
+        </div>
+        <a href="mailto:ai-info@qenauni.edu" class="btn-primary">Send Email</a>
+     </div>
+  </section>
+</main>
+
+<!-- Main Footer -->
+<footer class="main-footer border-top">
+  <div class="container footer-content">
+    <div class="logo">
+      <span class="gradient-text">Qena</span> AI.
+    </div>
+    <p class="copyright">&copy; 2024 Qena University | Developed with Angular</p>
+  </div>
+</footer>
