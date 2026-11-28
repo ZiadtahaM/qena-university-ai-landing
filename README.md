@@ -8,7 +8,7 @@ Welcome to the **Qena University AI Landing Page** repository! This project is a
 - **Responsive Design:** Fully responsive layout that looks stunning on desktops, tablets, and mobile devices.
 - **Dynamic Content Rendering:** Uses Angular's `*ngFor` directive to dynamically render research areas from a structured data model.
 - **Smooth Scrolling & Micro-animations:** Implements smooth scroll behaviors and subtle hover animations for interactive elements.
-- **Strict Typing:** Fully typed TypeScript components ensuring robust code quality.
+- **Strict Typing:** Fully typed TypeScript components for type safety.
 
 ## 🛠️ Technology Stack
 
