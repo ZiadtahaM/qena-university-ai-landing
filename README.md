@@ -1,5 +1,7 @@
 # Qena University AI Landing Page
 
+**Live demo:** https://ziadtaham.github.io/qena-university-ai-landing/
+
 Welcome to the **Qena University AI Landing Page** repository! This project is a modern, beautifully designed single-page application built with **Angular 16**. It serves as a showcase for the university's artificial intelligence research initiatives.
 
 ## 🌟 Features
